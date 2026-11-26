@@ -8,6 +8,8 @@
 
 https://github.com/user-attachments/assets/3526e58a-6143-427d-9029-17b4ba7d0773
 
+[下载介绍视频](docs/media/pointa-introduction.mp4)
+
 没带翻页笔？没关系，我有Pointa。
 
 无需登录，同在局域网下，扫码配对，即刻连接。让你的精彩演讲继续进行。。。

@@ -7,6 +7,8 @@
 
 https://github.com/user-attachments/assets/3526e58a-6143-427d-9029-17b4ba7d0773
 
+[Download the introduction video](docs/media/pointa-introduction.mp4)
+
 Use an Android phone to change slides and move an independent laser pointer on a Windows screen. Pair over a reachable local network. No account or cloud relay required.
 
 This is the **Windows app**. Install both the Windows receiver and the Android remote.
