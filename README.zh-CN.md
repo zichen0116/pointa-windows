@@ -6,7 +6,7 @@
 
 ![Pointa — Your phone. Your presenter.](./../assets/pointa-banner.png)
 
-[观看 Pointa 介绍视频](docs/media/pointa-introduction.mp4)
+https://github.com/user-attachments/assets/3526e58a-6143-427d-9029-17b4ba7d0773
 
 没带翻页笔？没关系，我有Pointa。
 

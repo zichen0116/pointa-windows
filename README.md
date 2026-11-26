@@ -3,9 +3,9 @@
 <p align="center">Your phone. Your presenter.</p>
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/zichen0116/pointa-android">Android companion</a> · <a href="LICENSE">MIT License</a></p>
 
-[![Watch the Pointa introduction](docs/media/pointa-banner.png)](docs/media/pointa-introduction.mp4)
+![Pointa](docs/media/pointa-banner.png)
 
-[Watch the introduction video](docs/media/pointa-introduction.mp4)
+https://github.com/user-attachments/assets/3526e58a-6143-427d-9029-17b4ba7d0773
 
 Use an Android phone to change slides and move an independent laser pointer on a Windows screen. Pair over a reachable local network. No account or cloud relay required.
 
